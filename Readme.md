@@ -1,1 +1,1 @@
-print ("*JizzzTest123*")
+*JizzzTest123*
