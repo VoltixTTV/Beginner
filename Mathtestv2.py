@@ -15,7 +15,9 @@ for question in range(10):
     else:
         print(f"Incorrect! The answer was {num1 + num2}\n")
 
-    print(f"You scored {score}/10")
+    
+    
+print(f"You scored {score}/10")
 
         
                        
